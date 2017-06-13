@@ -1,4 +1,4 @@
-# _Branches_ e o mundo mágico da _Sandbox_
+# _Branches_ e o mundo mágico do _Sandbox_
 
 ## O que é um _branch_?
 Ao trabalhar com um time de desenvolvimento em um sistema, é comum termos diversos membros trabalhando em uma mesma funcionalidade ou termos que alterar uma funcionalidade já dada como pronta - arrumar bugs, por exemplo. Para evitar **avacalhar** com algo que já está pronto, podemos criar um _branch_. Um _branch_ serve como uma caixa de areia, criando uma cópia do estado atual do repositório onde se pode alterar sem a preocupação de estragar uma parte importante do sistema. Uma vez que as alterações propostas em um branch estiverem testadas e funcionando, é possível realizar a operação _merge_ com o _branch_ "original", ou seja, inserir as alterações na versão estável da funcionalidade.
